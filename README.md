@@ -2,8 +2,6 @@
 
 One-page marketing homepage for **CS Septic & Services**, a septic contractor serving the South Carolina Lowcountry. Static HTML/CSS/JS — no framework, no build step.
 
-> ⚠️ The phone number on the site, **(555) 010-0123**, is a placeholder, and the review count / stats (120+ reviews, 15+ years, 500+ systems) are placeholder copy. Replace them with real values before going live.
-
 ## Features
 
 - **5-second clarity** — logo, "septic" headline, and a call button all above the fold; the phone number repeats in the top bar, header, every section, and the footer
