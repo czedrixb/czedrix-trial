@@ -54,3 +54,5 @@ Set the `SHOT_DIR` environment variable to also capture desktop/mobile screensho
 
 - Nav links are in-page anchors only — this is a single-page site by design.
 - The estimate form is intentionally non-functional; wire it to a backend or form service before launch.
+- Reviews, ratings, statistics, and response-time claims on the page are demonstration placeholders, not verified client data.
+- The deployment is intentionally non-indexable (robots meta, `X-Robots-Tag` header via `vercel.json`, and `robots.txt`) while it serves as a demo.

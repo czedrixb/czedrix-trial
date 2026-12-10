@@ -15,6 +15,9 @@ test.describe('CS Septic homepage', () => {
   test('hero answers "what + how to call" immediately', async ({ page }) => {
     await page.goto('/');
 
+    // Demo deployment must stay out of search engines
+    await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex, nofollow');
+
     // Logo and headline identify the business
     await expect(page.locator('.header__logo img')).toBeVisible();
     await expect(page.locator('h1')).toContainText(/septic/i);
