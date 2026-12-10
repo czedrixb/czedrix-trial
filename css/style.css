@@ -128,6 +128,7 @@ h3 { font-size: 1.5rem; font-weight: 700; }
   text-decoration: none;
   font-weight: 600;
   font-size: 0.98rem;
+  white-space: nowrap;
 }
 .nav a:hover { color: #000; text-decoration: underline; text-underline-offset: 4px; }
 .nav .nav__call { display: none; }
@@ -541,28 +542,7 @@ h3 { font-size: 1.5rem; font-weight: 700; }
 .footer ul { list-style: none; display: grid; gap: 0.45rem; font-size: 0.92rem; }
 .footer a { color: #a8a8a8; text-decoration: none; }
 .footer a:hover { color: var(--accent-bright); }
-.footer__legal { border-top: 1px solid #2a2a2a; padding: 1.2rem 0 4.5rem; font-size: 0.82rem; }
-
-/* Sticky mobile call bar */
-.callbar {
-  display: none;
-  position: fixed;
-  left: 0.8rem;
-  right: 0.8rem;
-  bottom: 0.8rem;
-  z-index: 60;
-  background: var(--accent);
-  color: #fff;
-  font-weight: 800;
-  font-size: 1.05rem;
-  text-decoration: none;
-  border-radius: 12px;
-  padding: 0.95rem;
-  justify-content: center;
-  align-items: center;
-  gap: 0.6rem;
-  box-shadow: 0 8px 24px rgba(21, 128, 61, 0.4);
-}
+.footer__legal { border-top: 1px solid #2a2a2a; padding: 1.2rem 0; font-size: 0.82rem; }
 
 /* ===== Responsive ===== */
 @media (max-width: 1020px) {
@@ -578,11 +558,8 @@ h3 { font-size: 1.5rem; font-weight: 700; }
   .footer__grid { grid-template-columns: 1fr 1fr; }
 }
 
-@media (max-width: 760px) {
-  .topbar__note { display: none; }
-  .topbar__inner { justify-content: center; }
-
-  .header__call { display: none; }
+/* Tablet: collapse nav links into the hamburger menu, keep the call button */
+@media (max-width: 900px) {
   .navtoggle { display: flex; }
   .nav {
     display: none;
@@ -602,6 +579,13 @@ h3 { font-size: 1.5rem; font-weight: 700; }
   .nav a { padding: 0.8rem 0; border-bottom: 1px solid var(--line); }
   .nav a:last-child { border-bottom: none; }
   .nav .nav__call { display: block; color: var(--accent); font-weight: 800; }
+}
+
+@media (max-width: 760px) {
+  .topbar__note { display: none; }
+  .topbar__inner { justify-content: center; }
+
+  .header__call { display: none; }
 
   .section { padding: 3.5rem 0; }
   .section__head { flex-direction: column; align-items: flex-start; gap: 1rem; margin-bottom: 1.8rem; }
@@ -609,6 +593,4 @@ h3 { font-size: 1.5rem; font-weight: 700; }
   .trust__inner { grid-template-columns: 1fr 1fr; gap: 1.1rem; }
   .form__row { grid-template-columns: 1fr; }
   .hero__cta .btn { width: 100%; justify-content: center; }
-  .callbar { display: flex; }
-  .footer__legal { padding-bottom: 6rem; }
 }

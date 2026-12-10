@@ -6,14 +6,14 @@ One-page marketing homepage for **CS Septic & Services**, a septic contractor se
 
 ## Features
 
-- **5-second clarity** — logo, "septic" headline, and a call button all above the fold; the phone number repeats in the top bar, header, every section, footer, and a sticky mobile call bar
+- **5-second clarity** — logo, "septic" headline, and a call button all above the fold; the phone number repeats in the top bar, header, every section, and the footer
 - **Google review badge** in the hero (G logo, 5 stars, rating + review count)
 - **Six service cards**: Septic Repair, New Septic Systems, Drain Fields, Aerobic Systems, Pumps & Lift Stations, Risers & Lids
 - **Trust signals** — licensed & insured, locally owned, fast response, upfront pricing
 - **Estimate form** (demo only — submitting shows a success state, nothing is sent)
 - Reviews, 3-step process, FAQ accordion, final CTA band
 - **Dynamics** — staggered scroll reveals (respects `prefers-reduced-motion`), card hover zoom, skewed trust band, slanted section edges, ghost background typography
-- Fully responsive; mobile gets a hamburger nav and a fixed bottom call bar
+- Fully responsive; tablet and mobile get a hamburger nav (the header call button stays visible on tablet)
 
 ## Design
 
@@ -43,7 +43,7 @@ npx serve -l 4173 .
 
 ## Tests
 
-Playwright E2E tests cover the phone/CTA visibility, Google badge, all six service cards, trust signals, form success state, FAQ accordion, and mobile nav/call bar.
+Playwright E2E tests cover the phone/CTA visibility, Google badge, all six service cards, trust signals, form success state, FAQ accordion, and the tablet/mobile hamburger nav.
 
 ```bash
 npx playwright install chromium   # first time only

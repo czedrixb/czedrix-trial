@@ -82,13 +82,9 @@ test.describe('CS Septic homepage', () => {
     await expect(answer).toBeHidden();
   });
 
-  test('mobile: nav toggle works and sticky call bar is visible', async ({ page }) => {
+  test('mobile: hamburger nav works', async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
     await page.goto('/');
-
-    // Sticky call bar with phone number
-    await expect(page.locator('.callbar')).toBeVisible();
-    await expect(page.locator('.callbar')).toContainText(PHONE);
 
     // Hamburger opens the menu, which includes a call link
     const nav = page.locator('#nav');
@@ -100,6 +96,21 @@ test.describe('CS Septic homepage', () => {
     // Tapping a link closes the menu
     await nav.locator('a[href="#services"]').click();
     await expect(nav).toBeHidden();
+  });
+
+  test('tablet: links collapse into hamburger, call button stays', async ({ page }) => {
+    await page.setViewportSize({ width: 768, height: 1024 });
+    await page.goto('/');
+
+    // Inline links are collapsed; call button and hamburger are visible
+    await expect(page.locator('#nav')).toBeHidden();
+    await expect(page.locator('.header__call')).toBeVisible();
+    await expect(page.locator('.header__call')).toContainText(PHONE);
+    await expect(page.locator('#navToggle')).toBeVisible();
+
+    // Hamburger menu opens
+    await page.click('#navToggle');
+    await expect(page.locator('#nav')).toBeVisible();
   });
 });
 
