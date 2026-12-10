@@ -1,6 +1,6 @@
-# CS Septic & Services — Website
+# Septic Company Website
 
-One-page marketing homepage for **CS Septic & Services**, a septic contractor serving the South Carolina Lowcountry. Static HTML/CSS/JS — no framework, no build step.
+One-page marketing homepage for a septic contractor serving the South Carolina Lowcountry. Static HTML/CSS/JS — no framework, no build step.
 
 ## Features
 
@@ -18,7 +18,7 @@ One-page marketing homepage for **CS Septic & Services**, a septic contractor se
 - **Palette**: monochrome ink `#111111` / silver `#a3a3a3` sampled from the logo, with a deep lawn-green accent (`#15803d`) for CTAs and highlights — all managed as CSS custom properties in `css/style.css`
 - **Type**: [Barlow Condensed](https://fonts.google.com/specimen/Barlow+Condensed) (display) + [Inter](https://fonts.google.com/specimen/Inter) (body) via Google Fonts
 - **Photos**: free stock from [Pexels](https://www.pexels.com), stored locally in `img/`
-- **Logo**: `img/logo-crop-ink.png` / `logo-crop-white.png` are cropped from the client's original logo files to remove the real phone number baked into the artwork (originals at https://cssepticservices.pages.dev/logo/)
+- **Logo**: `img/logo-crop-ink.png` / `logo-crop-white.png` are cropped from the client's original logo files to remove the real phone number baked into the artwork
 
 ## Project structure
 
